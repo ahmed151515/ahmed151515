@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ahmed Arafa</h1>
 <p align="center">
   <b>Backend Engineer</b> · Python (Django/DRF) & C# (ASP.NET Core)<br>
-  I build REST APIs, real-time systems, and AI-powered backend services.
+  I build REST APIs, real-time systems, and AI-integrated backend services.
 </p>
 
 <p align="center">
@@ -14,51 +14,69 @@
 
 ### About me
 - Computer Science graduate (2026) · ALX Software Engineering certified
-- Open to backend roles (Python / .NET), junior or internship
+- Open to Backend Engineer roles (Python / .NET) — full-time or internship
 - Based in Cairo, Egypt
 
 ### Tech stack
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+**Languages**  
+[https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white]
+[https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white]
+[https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white]
+[https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white]
+[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black]
 
-**Backend**
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/DRF-A30000?style=flat&logo=django&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Deno](https://img.shields.io/badge/Deno-000?style=flat&logo=deno&logoColor=white)
+**Backend**  
+[https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white]
+[https://img.shields.io/badge/DRF-A30000?style=flat&logo=django&logoColor=white]
+[https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white]
+[https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logo=dotnet&logoColor=white]
+[https://img.shields.io/badge/Deno-000?style=flat&logo=deno&logoColor=white]
 
-**Data & Infra**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+**Data & Infra**  
+[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white]
+[https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white]
+[https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white]
+[https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white]
+[https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white]
+[https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white]
 
-**Testing**
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
-
+**Testing, Tools & AI**  
+[https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white]
+[https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black]
+[https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white]
+[https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white]
+[https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat&logo=googlegemini&logoColor=white]
 
 ---
 
 ### Featured projects
 
 #### [CampusHub API](https://github.com/ahmed151515/CampusHup_API)
-University platform backend, built as a graduation project (7 contributors, I led backend & AI).
-- Versioned REST APIs with JWT + role-based access (students, faculty, admins)
-- Real-time course chat with WebSockets (Django Channels + Redis)
-- RAG-based academic advisor and essay auto-grader (Gemini, LangChain, pgvector)
-- **607 passing pytest tests**
+University academic platform backend — graduation project (7 contributors, I led backend & AI).
+- Versioned REST APIs with SimpleJWT, token blacklisting, and role-based access (students, faculty, admins)
+- Real-time course chat with WebSockets (Django Channels + Redis) and automated GPA/prerequisite workflows
+- RAG academic advisor and essay auto-grader (Gemini API, LangChain, local embeddings, Supabase `pgvector`)
+- **607 passing `pytest` tests**
 
-`Django` `DRF` `PostgreSQL` `Redis` `Channels` `Gemini`
+`Django 6` `DRF` `PostgreSQL` `Redis` `Channels` `pgvector` `Gemini`
 
 #### [Easy Copy](https://github.com/ahmed151515/easy_copy) · [Live demo](https://easy-copy.pages.dev/)
-Account-free file and note transfer between devices.
-- Password-protected sessions that expire after 15/30/60 minutes
-- bcrypt + JWT auth on Deno Edge Functions, signed file transfers
-- Cron job that cleans up
+Account-free cross-device file and note transfer platform.
+- Password-protected sessions with 15/30/60-minute lifetimes, 100MB storage & 3-note limits
+- bcrypt + JWT auth across Deno Edge Functions with signed file transfers on Supabase Storage
+- Automated cron job running every 30 minutes to clean up up to 50 expired sessions, files, and notes per run
+
+`PostgreSQL` `Supabase` `Deno Edge Functions` `Vue 3` `Cloudflare Pages`
+
+#### [Social Media App](https://github.com/ahmed151515/Social_Media_App)
+Layered community platform built with ASP.NET Core 8.0 MVC.
+- Clean layered architecture (`Core`, `Data`, `Services`, `Web`) with Repository & Unit of Work patterns
+- Async SQL Server data access with EF Core/LINQ, server-side pagination, and ASP.NET Core Identity
+
+`C#` `ASP.NET Core 8` `EF Core` `SQL Server` `LINQ`
+
+#### [Job Scraper](https://github.com/ahmed151515/jobscraper)
+Local Python CLI & web UI for collecting, scheduling, and AI-filtering WhatsApp Channel job posts.
+- SQLite storage, keyword or OpenAI-compatible/Ollama LLM filtering, browser review UI, and automated test suite
+
+`Python` `SQLite` `CLI` `LLM Filtering`

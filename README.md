@@ -53,6 +53,7 @@
   <a href="#tech-stack"><img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black" alt="Swagger"></a>
   <a href="#tech-stack"><img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"></a>
 </p>
+
 ---
 
 ### Featured projects
